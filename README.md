@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0349-intersection-of-two-arrays) |
 | [0486-predict-the-winner](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0905-sort-array-by-parity) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/LashminiAD/DSA_java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0349-intersection-of-two-arrays) |
 | [0771-jewels-and-stones](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0771-jewels-and-stones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/LashminiAD/DSA_java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0977-squares-of-a-sorted-array) |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/LashminiAD/DSA_java/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/LashminiAD/DSA_java/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0977-squares-of-a-sorted-array) |
 ## Simulation
@@ -204,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/LashminiAD/DSA_java/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/LashminiAD/Leetcode_dsa_java/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/LashminiAD/DSA_java/tree/master/0367-valid-perfect-square) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/LashminiAD/DSA_java/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
